@@ -2191,6 +2191,30 @@
           "infographic_posted": false
         }
       }
+    },
+    "https://pokemongo.com/news/winter-holiday-2026": {
+      "channels": {
+        "1086323326999343297": {
+          "thread_id": "1578122988967170225",
+          "infographic_posted": false
+        },
+        "1472476091108163888": {
+          "thread_id": "1578122996525306038",
+          "infographic_posted": false
+        }
+      }
+    },
+    "https://pokemongo.com/news/chingling-hatch-day-2026": {
+      "channels": {
+        "1086323326999343297": {
+          "thread_id": "1578123003772928113",
+          "infographic_posted": true
+        },
+        "1472476091108163888": {
+          "thread_id": "1578123010974552208",
+          "infographic_posted": true
+        }
+      }
     }
   },
   "seen_urls": [
@@ -2435,7 +2459,9 @@
     "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026",
     "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
     "https://pokemongo.com/news/clone-special-raid-day-2026",
-    "https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+    "https://pokemongo.com/news/live-events-ticketing-improvements-2026",
+    "https://pokemongo.com/news/winter-holiday-2026",
+    "https://pokemongo.com/news/chingling-hatch-day-2026"
   ],
   "seen_fb_posts": [
     "https://www.facebook.com/g47ix/posts/pfbid0oCrVQn1Chb7nKKK9p2fvcQS2jYGXDtPoY5pfJVjbY4RYGV9rv7MNShj6Wja2y5Ybl",
@@ -2909,7 +2935,10 @@
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1577263926402482299",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1577263991070138388",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1577416133965905931",
-    "https://discord.com/channels/1399362487333290004/1442860329146257478/1577691516464402534"
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1577691516464402534",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1577752011049537606",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1577846734556495997",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1578114909240164555"
   ],
   "posted_infographics": [],
   "bootstrapped": true
