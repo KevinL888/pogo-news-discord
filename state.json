@@ -2311,6 +2311,18 @@
           "infographic_posted": false
         }
       }
+    },
+    "https://pokemongo.com/news/go-pass-january-2027": {
+      "channels": {
+        "1086323326999343297": {
+          "thread_id": "1583584883744448615",
+          "infographic_posted": true
+        },
+        "1472476091108163888": {
+          "thread_id": "1583584890916577474",
+          "infographic_posted": true
+        }
+      }
     }
   },
   "seen_urls": [
@@ -2565,7 +2577,8 @@
     "https://pokemongo.com/news/communityday-january-2027-charcadet",
     "https://pokemongo.com/news/winter-marathon-warming-up-2027",
     "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
-    "https://pokemongo.com/news/gmax-inteleon-returns"
+    "https://pokemongo.com/news/gmax-inteleon-returns",
+    "https://pokemongo.com/news/go-pass-january-2027"
   ],
   "seen_fb_posts": [
     "https://www.facebook.com/g47ix/posts/pfbid0oCrVQn1Chb7nKKK9p2fvcQS2jYGXDtPoY5pfJVjbY4RYGV9rv7MNShj6Wja2y5Ybl",
@@ -3068,7 +3081,8 @@
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1582464631421669388",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1582507672085856377",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1582896944777273467",
-    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583188930855964896"
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583188930855964896",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583552114498469980"
   ],
   "posted_infographics": [],
   "bootstrapped": true
