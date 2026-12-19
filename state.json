@@ -2340,11 +2340,11 @@
       "channels": {
         "1086323326999343297": {
           "thread_id": "1583635474793365607",
-          "infographic_posted": false
+          "infographic_posted": true
         },
         "1472476091108163888": {
           "thread_id": "1583635482401841234",
-          "infographic_posted": false
+          "infographic_posted": true
         }
       }
     }
@@ -3110,7 +3110,8 @@
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1583188930855964896",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1583552114498469980",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1583586918287810762",
-    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583596443111788657"
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583596443111788657",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583642557731184751"
   ],
   "posted_infographics": [],
   "bootstrapped": true
