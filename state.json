@@ -2323,6 +2323,30 @@
           "infographic_posted": true
         }
       }
+    },
+    "https://pokemongo.com/news/gone-fishing-2027": {
+      "channels": {
+        "1086323326999343297": {
+          "thread_id": "1583635461891690527",
+          "infographic_posted": false
+        },
+        "1472476091108163888": {
+          "thread_id": "1583635468359176253",
+          "infographic_posted": false
+        }
+      }
+    },
+    "https://pokemongo.com/news/type-null-and-silvally": {
+      "channels": {
+        "1086323326999343297": {
+          "thread_id": "1583635474793365607",
+          "infographic_posted": false
+        },
+        "1472476091108163888": {
+          "thread_id": "1583635482401841234",
+          "infographic_posted": false
+        }
+      }
     }
   },
   "seen_urls": [
@@ -2578,7 +2602,9 @@
     "https://pokemongo.com/news/winter-marathon-warming-up-2027",
     "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
     "https://pokemongo.com/news/gmax-inteleon-returns",
-    "https://pokemongo.com/news/go-pass-january-2027"
+    "https://pokemongo.com/news/go-pass-january-2027",
+    "https://pokemongo.com/news/gone-fishing-2027",
+    "https://pokemongo.com/news/type-null-and-silvally"
   ],
   "seen_fb_posts": [
     "https://www.facebook.com/g47ix/posts/pfbid0oCrVQn1Chb7nKKK9p2fvcQS2jYGXDtPoY5pfJVjbY4RYGV9rv7MNShj6Wja2y5Ybl",
@@ -3082,7 +3108,9 @@
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1582507672085856377",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1582896944777273467",
     "https://discord.com/channels/1399362487333290004/1442860329146257478/1583188930855964896",
-    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583552114498469980"
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583552114498469980",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583586918287810762",
+    "https://discord.com/channels/1399362487333290004/1442860329146257478/1583596443111788657"
   ],
   "posted_infographics": [],
   "bootstrapped": true
